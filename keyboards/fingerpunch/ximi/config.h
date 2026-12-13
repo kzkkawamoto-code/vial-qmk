@@ -167,7 +167,7 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
     // Note that tap to click doesn't work on the slave side unless you enable relative mode
     // #define CIRQUE_PINNACLE_POSITION_MODE CIRQUE_PINNACLE_RELATIVE_MODE
     // #define CIRQUE_PINNACLE_SECONDARY_TAP_ENABLE
-    #define CIRQUE_PINNACLE_TAP_ENABLE
+    // #define CIRQUE_PINNACLE_TAP_ENABLE  // オーナーの希望でタップのクリックを切る
     #define POINTING_DEVICE_TASK_THROTTLE_MS 5
 #endif
 
